@@ -1,16 +1,4 @@
-# virtual environment
-.venv
-
-# python cache
+.venv/
 __pycache__/
 *.pyc
-
-# ML models (large binaries)
-*.pkl
-
-# jupyter
 .ipynb_checkpoints/
-
-# OS junk
-Thumbs.db
-.DS_Store
